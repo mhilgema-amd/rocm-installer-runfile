@@ -22,7 +22,9 @@ The ROCm Runfile installer is designed to support the follow list of Linux Distr
 
 * Ubuntu        : `22.04, 24.04`
 * RHEL          : `8.10, 9.4, 9.5`
-* SLES          : `15.6`
+* SLES          : `15.5, 15.6`
+
+__NOTE:__ For SLES 15.5, only ROCm releases up to 6.3.3 are supported.
 
 ## Building
 
@@ -65,6 +67,13 @@ Install the generic RHEL x.x prerequisites
 ```
 
 #### SLES
+
+Install the following for SLES 15.5:
+
+``` shell
+    sudo SUSEConnect -p PackageHub/15.5/x86_64
+    sudo zypper install awk cmake gcc gcc-c++ sudo wget rsync
+```
 
 Install the following for SLES 15.6:
 
